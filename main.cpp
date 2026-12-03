@@ -29,20 +29,36 @@ void absolute_diff() {
     (void)diff;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int mellow_meadow();
-extern "C" void mellow_cove();
-extern "C" void clever_orbit();
-extern "C" void noble_meadow();
-extern "C" void prime_compass();
+extern "C" void brisk_signal();
+extern "C" void serene_lantern();
+extern "C" void placid_haven();
+extern "C" void quiet_delta();
 
 int main() {
     integer_sqrt();
     sum_pair();
     sum_odds();
     absolute_diff();
-    mellow_cove();
-    clever_orbit();
-    noble_meadow();
-    prime_compass();
+    integer_power();
+    leading_zeros();
+    brisk_signal();
+    serene_lantern();
+    placid_haven();
+    quiet_delta();
     return mellow_meadow();
 }
